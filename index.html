@@ -209,3 +209,20 @@ footer p{font-size:12px;margin-top:12px}
 </footer>
 </body>
 </html>
+
+/* Telegram Button Animation */
+.btn {
+  animation: telegramPulse 1.2s infinite;
+  box-shadow: 0 0 12px #00e69a;
+}
+
+@keyframes telegramPulse {
+  0%, 100% {
+    transform: scale(1);
+    box-shadow: 0 0 10px #00e69a;
+  }
+  50% {
+    transform: scale(1.07);
+    box-shadow: 0 0 28px #00e69a;
+  }
+}
