@@ -210,19 +210,33 @@ footer p{font-size:12px;margin-top:12px}
 </body>
 </html>
 
-/* Telegram Button Animation */
-.btn {
-  animation: telegramPulse 1.2s infinite;
-  box-shadow: 0 0 12px #00e69a;
-}
 
-@keyframes telegramPulse {
-  0%, 100% {
-    transform: scale(1);
-    box-shadow: 0 0 10px #00e69a;
+<div id="redirectTimer" style="
+position:fixed;
+bottom:15px;
+left:50%;
+transform:translateX(-50%);
+background:#00e69a;
+color:#03150e;
+padding:10px 20px;
+border-radius:12px;
+font-weight:bold;
+z-index:9999;">
+Telegram पर जा रहे हैं: <span id="count">5</span>
+</div>
+
+<script>
+let seconds = 5;
+const count = document.getElementById("count");
+
+const timer = setInterval(() => {
+  seconds--;
+  count.textContent = seconds;
+
+  if (seconds <= 0) {
+    clearInterval(timer);
+    window.location.href =
+      "https://t.me/+fFUCbDDb7rk5NmZl";
   }
-  50% {
-    transform: scale(1.07);
-    box-shadow: 0 0 28px #00e69a;
-  }
-}
+}, 1000);
+</script>
