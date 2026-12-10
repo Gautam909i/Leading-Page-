@@ -1,278 +1,70 @@
+
 <!DOCTYPE html>
-<html lang="hi">
+<html lang="en">
 <head>
- <!-- Meta Pixel Code -->
-<script>
-!function(f,b,e,v,n,t,s)
-{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-n.queue=[];t=b.createElement(e);t.async=!0;
-t.src=v;s=b.getElementsByTagName(e)[0];
-s.parentNode.insertBefore(t,s)}(window, document,'script',
-'https://connect.facebook.net/en_US/fbevents.js');
-fbq('init', '1681805136730691');
-fbq('track', 'PageView');
-</script>
-<noscript><img height="1" width="1" style="display:none"
-src="https://www.facebook.com/tr?id=1681805136730691&ev=PageView&noscript=1"
-/></noscript>
-<!-- End Meta Pixel Code -->
-
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Goutam Jha - Share Market Education in Hindi">
-<title>Goutam Jha | Share Market Education</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#06152b">
+<title>Gautam Jha | Stock Market Insights</title>
 <style>
-*{margin:0;padding:0;box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{background:#050b13;color:#fff;font-family:Arial,sans-serif}
-:root{--green:#00e69a;--red:#ff5268;--muted:#a8b8c9}
-header{position:sticky;top:0;z-index:10;background:#081522ee;
-backdrop-filter:blur(12px);padding:18px 6%;display:flex;
-justify-content:space-between;align-items:center;border-bottom:1px solid #203344}
-.logo{font-size:23px;font-weight:900;letter-spacing:1px}
-.logo span{color:var(--green)}
-nav a{color:#d6e0e9;text-decoration:none;margin-left:18px;font-size:13px}
-.hero{min-height:690px;padding:85px 7%;display:grid;
-grid-template-columns:1fr 1fr;align-items:center;gap:35px;
-background:radial-gradient(ellipse at 75% 40%,#123a35,#050b13 60%)}
-.tag{color:var(--green);font-size:12px;letter-spacing:3px;font-weight:bold}
-h1{font-size:clamp(43px,6vw,75px);line-height:1.05;margin:22px 0}
-h1 span{color:var(--green)}
-p{color:var(--muted);line-height:1.8}
-
-/* Dark green animated Telegram buttons */
-.btn{
-display:inline-block;
-margin-top:25px;
-padding:16px 28px;
-background:#063d30;
-color:#00e69a;
-border:2px solid #00e69a;
-text-decoration:none;
-font-weight:bold;
-border-radius:9px;
-animation:buttonMove 0.8s infinite ease-in-out;
-box-shadow:0 0 15px #00e69a55;
-}
-@keyframes buttonMove{
-0%,100%{
-transform:scale(1);
-box-shadow:0 0 10px #00e69a55;
-}
-50%{
-transform:scale(1.08);
-box-shadow:0 0 28px #00e69a;
-}
-}
-
-.chart{background:#0b1927;border:1px solid #244638;
-border-radius:17px;padding:20px;box-shadow:0 0 45px #00e69a16}
-.chart svg{width:100%;height:auto;display:block}
-.gridline{stroke:#29404c;stroke-width:1}
-.graph{fill:none;stroke:var(--green);stroke-width:3;
-stroke-dasharray:10 8;animation:flow 2s linear infinite}
-.graph2{fill:none;stroke:var(--red);stroke-width:2;
-stroke-dasharray:8 9;animation:flow 3s linear infinite reverse}
-@keyframes flow{to{stroke-dashoffset:-50}}
-.candles{height:95px;display:flex;justify-content:space-around;align-items:center}
-.candle{width:10px;border-radius:2px;position:relative}
-.candle:before{content:"";position:absolute;width:2px;height:145%;
-left:4px;top:-22%;background:inherit}
-.up{background:var(--green)}
-.down{background:var(--red)}
-.market-label{color:#8da6b5;font-size:11px;letter-spacing:2px}
-.section{padding:85px 7%;text-align:center}
-.section h2{font-size:clamp(28px,4vw,42px);margin-bottom:15px}
-.cards{display:grid;grid-template-columns:repeat(4,1fr);
-gap:18px;margin-top:42px;text-align:left}
-.card{padding:25px;background:#0d1c2a;border:1px solid #203b49;
-border-radius:12px;transition:.25s}
-.card:hover{transform:translateY(-6px);border-color:var(--green)}
-.number{font-size:30px;color:var(--green);font-weight:bold;margin-bottom:18px}
-.card h3{margin-bottom:12px}
-.card p{font-size:14px}
-.about{background:#091522}
-.aboutbox{max-width:850px;margin:auto;padding:35px;
-border:1px solid #234235;border-radius:15px;background:#0d1d2a}
-.steps{display:grid;grid-template-columns:repeat(3,1fr);
-gap:18px;margin-top:35px}
-.step{background:#102435;padding:25px;border-radius:12px}
-.step b{color:var(--green);font-size:25px}
-.join{margin:20px auto 0;max-width:850px;padding:55px 25px;
-border-radius:18px;background:linear-gradient(130deg,#103d32,#102337);
-border:1px solid #245342}
-.faq{max-width:800px;margin:30px auto;text-align:left}
-details{padding:18px;border-bottom:1px solid #253b4b}
-summary{cursor:pointer;font-weight:bold}
-details p{padding-top:12px}
-footer{padding:45px 7%;text-align:center;background:#030810;
-border-top:1px solid #203344}
-footer p{font-size:12px;margin-top:12px}
-
-/* Five-second countdown display */
-.countdown-box{
-position:fixed;
-bottom:18px;
-left:50%;
-transform:translateX(-50%);
-z-index:9999;
-width:calc(100% - 30px);
-max-width:340px;
-background:#071b18;
-border:1px solid #00e69a;
-border-radius:12px;
-padding:12px 15px;
-text-align:center;
-box-shadow:0 0 25px #00e69a55;
-}
-.countdown-box p{font-size:13px;color:#fff;line-height:1.5}
-#timer{font-size:27px;font-weight:900;color:#00e69a;margin-top:3px}
-.countdown-box small{font-size:10px;color:#a8b8c9}
-
-@media(max-width:750px){
- header{padding:17px 5%}nav{display:none}
- .hero{grid-template-columns:1fr;padding:65px 6%;min-height:auto}
- .cards{grid-template-columns:1fr 1fr}
- .steps{grid-template-columns:1fr}
- .section{padding:65px 6%}
-}
-@media(max-width:420px){.cards{grid-template-columns:1fr}}
-@media(prefers-reduced-motion:reduce){
- *,*::before,*::after{scroll-behavior:auto!important;animation:none!important;transition:none!important}
-}
+*{box-sizing:border-box}
+body{margin:0;padding:20px 12px;min-height:100vh;display:flex;align-items:center;justify-content:center;font-family:Arial,sans-serif;color:#e8f4ff;background:linear-gradient(145deg,#020e20,#102849,#031225)}
+.card{width:100%;max-width:440px;padding:27px 17px 32px;text-align:center;border:1.5px solid #078cff;border-radius:27px;background:linear-gradient(145deg,#122b4c,#07172e);box-shadow:0 0 25px #0066aa22}
+.profile{width:118px;height:118px;object-fit:cover;object-position:center 30%;border-radius:50%;border:5px solid #07172e;outline:5px solid #079cff;margin:5px auto 30px;display:block}
+.tag{display:inline-block;border:1.5px solid #078cff;border-radius:30px;padding:10px 14px;color:#8bdcff;font-size:11px;letter-spacing:2px;margin-bottom:17px}
+h1{font-size:32px;color:#c9eaff;margin:10px 0 17px}
+.subtitle{color:#c1d5ec;font-size:15px;line-height:1.65;margin:0}
+.line{width:75px;height:5px;background:#08baff;border-radius:10px;box-shadow:0 0 14px #08baff;margin:23px auto 24px}
+.features{text-align:left;padding:17px 14px;border:1px solid #1c416a;border-radius:20px;background:#ffffff09;margin-bottom:24px}
+.features p{font-size:15px;margin:0 0 12px;line-height:1.35;color:#e5f1ff}
+.features p:last-child{margin-bottom:0}
+.btn{display:flex;align-items:center;justify-content:center;width:100%;min-height:57px;padding:12px 8px;border-radius:17px;text-decoration:none;font-size:17px;font-weight:bold;margin-top:13px}
+.primary{background:linear-gradient(100deg,#0875ff,#08c5ed);color:white}
+.secondary{border:1.5px solid #078cff;color:#8bdcff;background:transparent}
+.note{color:#a9bfd8;font-size:10px;line-height:1.5;margin:20px 4px 0}
 </style>
 </head>
 <body>
+<main class="card">
 
-<header>
- <div class="logo">GOUTAM <span>JHA.</span></div>
- <nav>
-  <a href="#home">HOME</a>
-  <a href="#learn">LEARN</a>
-  <a href="#about">ABOUT</a>
-  <a href="#contact">CONTACT</a>
- </nav>
-</header>
+<img class="profile" src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABUOEBIQDRUSERIYFhUZHzQiHx0dH0AuMCY0TENQT0tDSUhUXnlmVFlyWkhJaY9qcnyAh4iHUWWUn5ODnXmEh4L/2wBDARYYGB8cHz4iIj6CVklWgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoL/wAARCACWAJYDASIAAhEBAxEB/8QAGgAAAgMBAQAAAAAAAAAAAAAAAgQAAwUBBv/EADMQAAEEAAQEAwYHAQEBAAAAAAEAAgMRBBIhMQVBUXETImEUMnKBkbEGIzRCUqHBczNU/8QAGgEAAwEBAQEAAAAAAAAAAAAAAQIDBAAFBv/EACMRAAICAgMAAgMBAQAAAAAAAAABAhEDIQQSMUFREyJhMkL/2gAMAwEAAhEDEQA/AGnsMcjmO3BpdaU5xCKw2YD0d/iSG6SE7VhaLWlGCqgUbSqpiUWgokAKMI2CjqiPw3eF4n7bpZvEca6BtRlod6o2Ch+1LXmJeMYgONSfIDRAOLY46eJV7E8kOyD0PVWuWvLO4pjKAdK2/QBC3jE7T75I9Qu7o7oz1dpGRzpJnEHTYLPwnGyTknog/uG4WnD4T2AsdYTJpgaaI3OOasDn9V0N9VMqbQjs5ncp4jvRdylcyFHQKZPFd0CimR3RRdo7Y8x7JcPlf+4UVlv8riCDor8NJ+V80EmptebC4ujY6Kw8eqMPCHKugLSmTZYHhG146qtoVjQnFOYifwsO94OwteWxmIdIC5zvMTqt/jT/AAuHOqreQF5/DYb2l/m0Y0WVzdBSsTiEj3+Rpd2VzsJin6mP+1swQMbQYzQJvwqbRCyyy70aY4tbPMtglZeeM6DerSxvNqK7r13s9m6CoxfDY5mkluvUboLN9nPD9Hmm3VhP4DGSYeRupLT+30SmKw78LMWO1HIoYycwrcLQne0Qa+GexkfJ7O58DQ9+W2tPNBgJMVJCXYuNrHXoB0WXFisa1gbHJCaGxCJuN4iGjSAjsU/ZCUzcBRBYY4hxAbwwH5laHDsacThRK9gaSSCAUbs6qHVEIlb0KiINCWGfTSPVXE2lYTqe6ZWWtlrOoguBEAqoRnWq1gJ2CkcdlNsYAE1go8/+ISfyIa3t3+JfDxsw8JMrw21ocVjEnF4ido4bP1KyZ5IzOXnUHbnaWauNlMfo5Dj8Kx1X8ytBssU7RkcFhyQQSx5iMvrSHCPOHlyWVlaVaNKu9m8RWlKOFC6Sz8W6OIEH6pV3FZs2UxZm9QppX4O9A8YwzZsOXgeZuqzeH4UEl7zYBqlrunZiMPKGe9lPlKTwTcsJ9XErRhuqZnzVdoKHDxwlxjbRcdbKsaPKoOfdcbsr0QsJW8F/Qj4j91Tequ4L+jPxu+6aKFl4PqKKKhMTi3+abSzBTh3CbDVmNBALVrGrjWq1opMKWMoJbH8TjwTmMLS97taHIJgFef4ya4hIXfxbX0Qfg0Em9juIlbiyZo7HitDdeVLKn4XKx2Y25vUJ6P8ALwkA28tlMYefLz0SZG4lcaTRkQ4JrAazNJ52roMMZcXGGi6FErQxMsRIa0Na530XcLJDDJQeHHrsoW2XpIV4lG7xDloBo26pKDG+C6pWFo6kFbWKayR2bQjmlX8POvhk5TuNwUqa8YXYu6RkwEsfvN6cwgjGRjW9ArRgzhw/LqXDYBUWtWGqM2b0MHfuhB0Qh2/dcB0ViAdpngv6V/8A0d90kXJzgn6eT/oUYiy8NAqKKJxLKg2pGfEE2Gqixmj+P/E6xoOyzGgANRgKwMXSxcmArAWDjZsPxHEtEDnZmAteCK0B5L0FUvJwuYGkGTKSXA+S+Z5p1HsK5dNjmLdkYyMHZoCWM5haL0sc1ZiyC2NzTdtAVWPiE8ETgdW6UEmb/STNGF/raKJZTJcgfZGypgc9khdT29SdkWGa+8jrYAdwLC2YsFiwPJLG4FmY39lN6VDre2JYWad85/NthaRWyewGKcAYnnVppZ2KkdFN4czG5jsWaoMOZ5MTmykV7xPNTcb2UTrRs4geMMoJF8waWeWW46ruMxfs0Nmy9+grl6rN9vI/n9VXDF+kM0l4aAj315oRHpvzKRbjpDZF1fMrvtsg5H6q1kKY4Y/VOcF0imHSQrH9tfzBWtwF2eCV3V9poeizWjSKiKlFUiLi7Z8X+LQa3RvdIsIdk+L/ABXz46KBuhDnDkFhs3Rg5aQ3lHRCXtbvI1vdywcRjp5wfN5eg0/pIZ3tkvNYKezVHhSats9O/Fwk5RPG4+jgsGGBjabI4BzrNV6nml3OD2+YNv0QOlIZrryF6oxm0M+DD/oaxBZ4YEbw4N005KqGWiGna0DZLw5aWhutgAKgvyEFdL91ZncfxukNvzRvzAGlaziDG0CLJ5ZdUEeMY+MAgE7ImSRNkzGNt2oP+jp/Q1EB/wChZlA5FVST0KFWTqpi8XGIw1lWVnue5xzWRrokUW3spFdnSJxJkr53NLSPCABFbWLWadFqGaVwIe8uvcnmuMbG19+G36LWppKkdLgyk7sz4/dVknvfIfZaTQ2Q0Q2v41oqsRg2u80ZyO/idkOws+HOK1szyt78O/p5Pi/xYbmua4tcKI3C3fw2Lgl+IfZPD0w5EzXpRGGqK1kKZh4jEuZK+FpALDRsJYzOvzb9SgxD/El8SNwI6LgPIjssb9PpcEVFU0GZSDeUdwhkIdqFy8um4Qg6kLjRo446qXXzUdqFXL7t9Fwk3SDzW4tQObYVTXEPspiwRY2R8PLyblYqWvYfLqu+JMb7pnLasjhB1KDnRJQsqgge82836K+ZobTRy1TDQGNvkEo55e4uKkpOTNvHhsFuhpS1ByXOQ7pzcXRPDSdLKsDhuTmceQS4OlroNhdY3pc8xu99jHep1pO/h+TDwHENmf4QLrbm5hZzRzICYiGbM/Tb+lSO3R5/Nxfp2S8PR+1YD/6mf2ovOm+qit+P+ni9xMsrVv06odu3L0KIE90Lh9Csx9NJL4CuwgJ1XC7681y7eOy4XuWBA8W0hdBUK4Z7QsQia4tR1qhaKdRRsyOH2XxyA70mPGYBySoaEQaFNqx48dFkspk8o2Q7BTQFcO6KVGmMVFUicwPRCdmoj747ICdW9iiCQQKJuqpadVa0oBhKyzfQK+MkcjWyXGY7mh6KwNcNR9UyfyNOKmmmXkKIY7AIdof6UWqM01s+ey8ScZtRWhMyPHIDsEOYn3lZZQloWQ+gaZVJ5bIQsPmr0RzaRn0VMR/M+SZeGSbrIkXA6Huug6nsg6rrNSUpVS+Dp3B9UEuhBRO2UlFsRQJ7TCYbCIKiE6Urggx8crVhKDdRcugSgVZL81oL8w+a4XWVy/OOyKISlZWw2fmm2DQGkkDV1vavhsaglFoTBPdDOXraJgI91/yKFrngbos17i0Db6Wtk5PFeqiBu1bqLhaKbpA+WuSiiAs20tFEjyQeyqhPnUUVF4edJv8AIhyJt2OpXMPEXufRFBRRWSTgZ+8lmdM5JGRGH3oTSgaXx0oopzik1RqxTlJOyiOwUw1RRJP0pxm3HZ1C/wBxRRCCuSK8htY20ACWgEGkDjRd2UUWnMkkqPK4sm27ZQ0+bumYXEKKKEjVgexlpRKKJUetEIFRRRE4/9k=" alt="Gautam Jha">
 
-<section class="hero" id="home">
- <div>
-  <div class="tag">WELCOME TO STOCK MARKET EDUCATION</div>
-  <h1>LEARN THE<br>MARKET.<br><span>BUILD KNOWLEDGE.</span></h1>
-  <p>शेयर मार्केट की दुनिया को आसान हिंदी में समझें।
-  Candlestick, Charts, Market Basics और Risk Management
-  की शैक्षणिक जानकारी एक ही जगह।</p>
-  <a class="btn" href="https://t.me/+fFUCbDDb7rk5NmZl">JOIN TELEGRAM ↗</a>
- </div>
- <div class="chart">
-  <div class="market-label">ANIMATED MARKET GRAPH • ILLUSTRATION</div>
-  <svg viewBox="0 0 500 250" aria-label="Decorative animated chart">
-   <g class="gridline">
-    <path d="M0 40H500 M0 90H500 M0 140H500 M0 190H500 M0 240H500"/>
-    <path d="M50 0V250 M150 0V250 M250 0V250 M350 0V250 M450 0V250"/>
-   </g>
-   <path class="graph2" d="M0 180 L50 140 L100 165 L150 100 L200 130 L250 75 L300 110 L350 60 L400 90 L450 30 L500 50"/>
-   <path class="graph" d="M0 210 L50 175 L100 190 L150 130 L200 150 L250 105 L300 130 L350 80 L400 100 L450 45 L500 20"/>
-  </svg>
-  <div class="candles">
-   <i class="candle up" style="height:35px"></i>
-   <i class="candle down" style="height:50px"></i>
-   <i class="candle up" style="height:65px"></i>
-   <i class="candle up" style="height:42px"></i>
-   <i class="candle down" style="height:30px"></i>
-   <i class="candle up" style="height:70px"></i>
-   <i class="candle down" style="height:45px"></i>
-   <i class="candle up" style="height:55px"></i>
-  </div>
-  <div class="market-label">ILLUSTRATIVE GRAPH — NOT LIVE MARKET DATA</div>
- </div>
+<div class="tag">OFFICIAL TELEGRAM COMMUNITY</div>
+<h1>GAUTAM JHA</h1>
+
+<p class="subtitle">
+Stock Market Insights<br>
+Market Research &amp; Educational Updates
+</p>
+
+<div class="line"></div>
+
+<section class="features">
+<p>📈 Stock Market Insights</p>
+<p>📊 Market Trends &amp; Analysis</p>
+<p>💹 Financial Market Updates</p>
+<p>📚 Educational Market Content</p>
 </section>
 
-<section class="section" id="learn">
- <div class="tag">OUR LEARNING TOPICS</div>
- <h2>WHAT YOU WILL LEARN</h2>
- <p>शुरुआती लोगों के लिए शेयर मार्केट की बुनियादी शिक्षा।</p>
- <div class="cards">
-  <div class="card"><div class="number">01</div><h3>Market Basics</h3><p>NSE, BSE, Shares और Demat Account की जानकारी।</p></div>
-  <div class="card"><div class="number">02</div><h3>Candlestick</h3><p>Candlestick के प्रकार और उनकी बुनियादी समझ।</p></div>
-  <div class="card"><div class="number">03</div><h3>Chart Learning</h3><p>Charts और Technical Analysis की शैक्षणिक जानकारी।</p></div>
-  <div class="card"><div class="number">04</div><h3>Risk Management</h3><p>शेयर बाजार के जोखिम और पूँजी सुरक्षा की शिक्षा।</p></div>
-  <div class="card"><div class="number">05</div><h3>Fundamental Basics</h3><p>कंपनी की वित्तीय जानकारी समझना सीखें।</p></div>
-  <div class="card"><div class="number">06</div><h3>Trading Knowledge</h3><p>Trading के सामान्य नियम और प्रक्रियाएँ समझें।</p></div>
-  <div class="card"><div class="number">07</div><h3>Market Psychology</h3><p>भावनाओं और जोखिम के बारे में सीखें।</p></div>
-  <div class="card"><div class="number">08</div><h3>Financial Literacy</h3><p>वित्तीय जागरूकता और जिम्मेदार फैसलों की जानकारी।</p></div>
- </div>
-</section>
+<a class="btn primary"
+href="https://t.me/+fFUCbDDb7rk5NmZl"
+target="_blank" rel="noopener noreferrer">
+JOIN TELEGRAM CHANNEL
+</a>
 
-<section class="section about" id="about">
- <div class="tag">ABOUT THE PLATFORM</div>
- <h2>ABOUT GOUTAM JHA</h2>
- <div class="aboutbox">
-  <p>Goutam Jha Stock Market Education का उद्देश्य
-  हिंदी में शेयर बाजार की बुनियादी जानकारी और वित्तीय
-  जागरूकता उपलब्ध कराना है। यहाँ शैक्षणिक विषयों को
-  सरल भाषा में समझने पर ध्यान दिया जाता है।</p>
- </div>
- <div class="steps">
-  <div class="step"><b>01</b><h3>Learn Basics</h3><p>बुनियादी जानकारी सीखें।</p></div>
-  <div class="step"><b>02</b><h3>Understand Charts</h3><p>चार्ट की भाषा समझें।</p></div>
-  <div class="step"><b>03</b><h3>Know The Risks</h3><p>बाजार के जोखिम जानें।</p></div>
- </div>
-</section>
+<a class="btn secondary"
+href="https://t.me/+fFUCbDDb7rk5NmZl"
+target="_blank" rel="noopener noreferrer">
+EXPLORE OUR COMMUNITY
+</a>
 
-<section class="section" id="contact">
- <div class="join">
-  <div class="tag">JOIN OUR TELEGRAM COMMUNITY</div>
-  <h2>LEARN WITH GOUTAM JHA</h2>
-  <p>शेयर मार्केट की शैक्षणिक जानकारी के लिए Telegram Channel से जुड़ें।</p>
-  <a class="btn" href="https://t.me/+fFUCbDDb7rk5NmZl">JOIN TELEGRAM NOW ↗</a>
- </div>
-</section>
+<p class="note">
+Educational and informational content only.
+Trading involves market risk.
+No profits or returns are guaranteed.
+</p>
 
-<section class="section">
- <div class="tag">COMMON QUESTIONS</div>
- <h2>FAQ</h2>
- <div class="faq">
-  <details><summary>यह वेबसाइट किस बारे में है?</summary><p>यह शेयर मार्केट की सामान्य शैक्षणिक जानकारी के लिए है।</p></details>
-  <details><summary>क्या यहाँ Buy/Sell Tips मिलती हैं?</summary><p>नहीं। यहाँ व्यक्तिगत निवेश सलाह या शेयर खरीदने-बेचने की सिफारिश नहीं दी जाती।</p></details>
-  <details><summary>क्या शेयर बाजार में जोखिम है?</summary><p>हाँ। शेयर बाजार में पूँजी का नुकसान हो सकता है। निवेश करने से पहले जोखिम समझें।</p></details>
- </div>
-</section>
-
-<footer>
- <h2>GOUTAM <span style="color:#00e69a">JHA</span></h2>
- <p>SHARE MARKET EDUCATION</p>
- <p>यह वेबसाइट केवल सामान्य शैक्षणिक जानकारी प्रदान करती है।
- यह SEBI Registered Investment Adviser या Research Analyst होने का दावा नहीं करती।
- यहाँ कोई व्यक्तिगत निवेश सलाह, Buy/Sell Recommendation या Guaranteed Return नहीं दिया जाता।</p>
- <p>शेयर बाजार में निवेश जोखिम के अधीन है। निर्णय लेने से पहले स्वयं उचित जाँच करें।</p>
- <p>© 2026 Goutam Jha. All rights reserved.</p>
-</footer>
-
-<!-- Five-second automatic Telegram redirect -->
-<div class="countdown-box" id="countdownBox">
- <p>JOIN TELEGRAM COMMUNITY</p>
- <div id="timer">05</div>
- <small>आपको Telegram चैनल पर भेजा जा रहा है...</small>
-</div>
-
-<script>
-(function(){
- let seconds = 5;
- const timer = document.getElementById("timer");
- const telegramLink = "https://t.me/+fFUCbDDb7rk5NmZl";
-
- const countdown = setInterval(function(){
-   seconds--;
-   timer.textContent = "0" + seconds;
-
-   if(seconds <= 0){
-     clearInterval(countdown);
-     window.location.href = telegramLink;
-   }
- }, 1000);
-})();
-</script>
+</main>
 </body>
 </html>
+
