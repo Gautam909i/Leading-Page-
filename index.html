@@ -6,30 +6,196 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#06152b">
 <title>Gautam Jha | Stock Market Insights</title>
+
 <style>
 *{box-sizing:border-box}
-body{margin:0;padding:20px 12px;min-height:100vh;display:flex;align-items:center;justify-content:center;font-family:Arial,sans-serif;color:#e8f4ff;background:linear-gradient(145deg,#020e20,#102849,#031225)}
-.card{width:100%;max-width:440px;padding:27px 17px 32px;text-align:center;border:1.5px solid #078cff;border-radius:27px;background:linear-gradient(145deg,#122b4c,#07172e);box-shadow:0 0 25px #0066aa22}
-.profile{width:118px;height:118px;object-fit:cover;object-position:center 30%;border-radius:50%;border:5px solid #07172e;outline:5px solid #079cff;margin:5px auto 30px;display:block}
-.tag{display:inline-block;border:1.5px solid #078cff;border-radius:30px;padding:10px 14px;color:#8bdcff;font-size:11px;letter-spacing:2px;margin-bottom:17px}
-h1{font-size:32px;color:#c9eaff;margin:10px 0 17px}
-.subtitle{color:#c1d5ec;font-size:15px;line-height:1.65;margin:0}
-.line{width:75px;height:5px;background:#08baff;border-radius:10px;box-shadow:0 0 14px #08baff;margin:23px auto 24px}
-.features{text-align:left;padding:17px 14px;border:1px solid #1c416a;border-radius:20px;background:#ffffff09;margin-bottom:24px}
-.features p{font-size:15px;margin:0 0 12px;line-height:1.35;color:#e5f1ff}
-.features p:last-child{margin-bottom:0}
-.btn{display:flex;align-items:center;justify-content:center;width:100%;min-height:57px;padding:12px 8px;border-radius:17px;text-decoration:none;font-size:17px;font-weight:bold;margin-top:13px}
-.primary{background:linear-gradient(100deg,#0875ff,#08c5ed);color:white}
-.secondary{border:1.5px solid #078cff;color:#8bdcff;background:transparent}
-.note{color:#a9bfd8;font-size:10px;line-height:1.5;margin:20px 4px 0}
+
+html,body{
+margin:0;
+width:100%;
+height:100%;
+overflow:hidden;
+}
+
+body{
+padding:8px;
+min-height:100svh;
+display:flex;
+align-items:center;
+justify-content:center;
+font-family:Arial,sans-serif;
+color:#e8f4ff;
+background:linear-gradient(145deg,#020e20,#102849,#031225);
+}
+
+.card{
+width:100%;
+max-width:390px;
+max-height:calc(100svh - 16px);
+overflow:hidden;
+padding:13px 15px 14px;
+text-align:center;
+border:1.5px solid #078cff;
+border-radius:23px;
+background:linear-gradient(145deg,#122b4c,#07172e);
+box-shadow:0 0 25px #0066aa22;
+}
+
+.profile{
+width:76px;
+height:76px;
+object-fit:cover;
+object-position:center 30%;
+border-radius:50%;
+border:4px solid #07172e;
+outline:4px solid #079cff;
+margin:2px auto 15px;
+display:block;
+}
+
+.tag{
+display:inline-block;
+border:1.5px solid #078cff;
+border-radius:30px;
+padding:7px 11px;
+color:#8bdcff;
+font-size:9px;
+letter-spacing:1.5px;
+margin-bottom:9px;
+}
+
+h1{
+font-size:25px;
+color:#c9eaff;
+margin:5px 0 8px;
+}
+
+.subtitle{
+color:#c1d5ec;
+font-size:12px;
+line-height:1.45;
+margin:0;
+}
+
+.line{
+width:55px;
+height:4px;
+background:#08baff;
+border-radius:10px;
+box-shadow:0 0 14px #08baff;
+margin:12px auto 13px;
+}
+
+.features{
+text-align:left;
+padding:10px 12px;
+border:1px solid #1c416a;
+border-radius:15px;
+background:#ffffff09;
+margin-bottom:12px;
+}
+
+.features p{
+font-size:12px;
+margin:0 0 7px;
+line-height:1.25;
+color:#e5f1ff;
+}
+
+.features p:last-child{
+margin-bottom:0;
+}
+
+.btn{
+display:flex;
+align-items:center;
+justify-content:center;
+width:100%;
+min-height:43px;
+padding:8px 7px;
+border-radius:13px;
+text-decoration:none;
+font-size:13px;
+font-weight:bold;
+margin-top:8px;
+}
+
+.primary{
+background:linear-gradient(100deg,#0875ff,#08c5ed);
+color:white;
+animation:telegramNudge 1.7s ease-in-out infinite;
+transform-origin:center;
+}
+
+@keyframes telegramNudge{
+0%,100%{transform:translateY(0) scale(1)}
+15%{transform:translateY(-3px) scale(1.015)}
+30%{transform:translateY(0) scale(1)}
+45%{transform:translateY(-2px) scale(1.01)}
+60%{transform:translateY(0) scale(1)}
+}
+
+@media(prefers-reduced-motion:reduce){
+.primary{animation:none}
+}
+
+.secondary{
+border:1.5px solid #078cff;
+color:#8bdcff;
+background:transparent;
+}
+
+.note{
+color:#a9bfd8;
+font-size:9px;
+line-height:1.35;
+margin:10px 3px 0;
+}
+
+@media(max-height:650px){
+.card{padding:9px 13px}
+.profile{
+width:58px;
+height:58px;
+margin-bottom:10px;
+}
+.tag{
+padding:5px 9px;
+margin-bottom:6px;
+}
+h1{
+font-size:21px;
+margin:4px 0 5px;
+}
+.subtitle{font-size:11px}
+.line{margin:8px auto}
+.features{
+padding:7px 10px;
+margin-bottom:8px;
+}
+.features p{
+font-size:11px;
+margin-bottom:5px;
+}
+.btn{
+min-height:37px;
+margin-top:6px;
+font-size:12px;
+}
+.note{margin-top:7px}
+}
 </style>
 </head>
+
 <body>
+
 <main class="card">
 
-<img class="profile" src="data:image/jpeg;base64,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" alt="Gautam Jha">
+<img class="profile"
+src="data:image/jpeg;base64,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" alt="Gautam Jha">
 
 <div class="tag">OFFICIAL TELEGRAM COMMUNITY</div>
+
 <h1>GAUTAM JHA</h1>
 
 <p class="subtitle">
@@ -48,13 +214,15 @@ Market Research &amp; Educational Updates
 
 <a class="btn primary"
 href="https://t.me/+fFUCbDDb7rk5NmZl"
-target="_blank" rel="noopener noreferrer">
+target="_blank"
+rel="noopener noreferrer">
 JOIN TELEGRAM CHANNEL
 </a>
 
 <a class="btn secondary"
 href="https://t.me/+fFUCbDDb7rk5NmZl"
-target="_blank" rel="noopener noreferrer">
+target="_blank"
+rel="noopener noreferrer">
 EXPLORE OUR COMMUNITY
 </a>
 
@@ -67,4 +235,3 @@ No profits or returns are guaranteed.
 </main>
 </body>
 </html>
-
